@@ -10,8 +10,12 @@ import random
 # Define the RSS sources
 RSS_SOURCES = [
     'https://zhujiwiki.com/feed/',
+    'https://lala.im/feed',
+    'https://www.idcoffer.com/feed',
+    'https://www.zrblog.net/feed',
+    'https://www.v2kt.com/feed',
     'https://lowendtalk.com/categories/offers/feed.rss',
-    'https://feeds.arstechnica.com/arstechnica/index/'
+    'https://lowendspirit.com/categories/offers/feed.rss'
 ]
 
 TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN")
