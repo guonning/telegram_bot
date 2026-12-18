@@ -9,8 +9,8 @@ import os
 import random
 # Define the RSS sources
 RSS_SOURCES = [
-    'https://techcrunch.com/feed/',
-    'https://www.theverge.com/rss/index.xml',
+    'https://zhujiwiki.com/feed/',
+    'https://lowendtalk.com/categories/offers/feed.rss',
     'https://feeds.arstechnica.com/arstechnica/index/'
 ]
 
